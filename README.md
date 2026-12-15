@@ -6,9 +6,9 @@ Supplementary material of the paper
 > Transformer Attention Across SRAM, RRAM, and Digital In-Memory Computing,"
 > *IEEE Access*, submitted, 2026.
 
-DOI of this record: **10.5281/zenodo.25221353**
-Code, data and appendices: **10.5281/zenodo.25221351**
-GitHub: https://github.com/hariguruv/token-pruned-cim-dse-supplementary (code: https://github.com/hariguruv/token-pruned-cim-dse)
+DOI of this record: assigned by Zenodo when release v1.0 is published (see the Zenodo badge / release page)
+Code, data and appendices: https://github.com/hariguruv/token-pruned-cim-dse
+GitHub: https://github.com/hariguruv/token-pruned-cim-dse-supplementary
 
 ## Contents
 
@@ -48,4 +48,4 @@ CC BY 4.0.
 
 M. V and R. Sakthivel, "Supplementary material for model-based design-space
 exploration of token-pruned Transformer attention across SRAM, RRAM and
-digital in-memory computing," Zenodo, v1.0, 2026, doi: 10.5281/zenodo.25221353.
+digital in-memory computing," Zenodo, v1.0, 2026, doi: (Zenodo DOI of release v1.0).
