@@ -1,0 +1,16 @@
+{
+  "upload_type": "dataset",
+  "title": "Supplementary material for model-based design-space exploration of token-pruned Transformer attention across SRAM, RRAM and digital in-memory computing",
+  "version": "1.0",
+  "creators": [
+    {"name": "V, Mohith", "affiliation": "SENSE, Vellore Institute of Technology, Vellore, India"},
+    {"name": "Sakthivel, R", "affiliation": "SENSE, Vellore Institute of Technology, Vellore, India"}
+  ],
+  "description": "Result tables (CSV), supplementary figures S1-S7 and all figures in vector and 600-dpi raster form for the paper 'Model-Based Design-Space Exploration of Token-Pruned Transformer Attention Across SRAM, RRAM, and Digital In-Memory Computing'.",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["compute-in-memory", "token pruning", "Transformer", "RRAM", "SRAM", "design space exploration"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.25221351", "relation": "isSupplementTo", "resource_type": "software"}
+  ]
+}

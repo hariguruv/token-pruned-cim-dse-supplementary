@@ -1,0 +1,5 @@
+Scenario,Reported (×),Model (×)
+"Digital pruning, 75 % pruned",2.3,2.30
+"CIM pruning, 50 % pruned",3.3,3.30
+"CIM pruning, 75 % pruned",6.4,6.40
+"CIM pruning, 75 % pruned, with buffer reuse",12.9,12.90

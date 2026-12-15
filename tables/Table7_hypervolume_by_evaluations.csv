@@ -1,0 +1,5 @@
+Strategy,10 evaluations,15 evaluations,20 evaluations,36 evaluations
+Random search,0.146,0.202,0.217,0.220
+NSGA-II,0.193,0.197,0.197,0.197
+Surrogate-guided,0.146,0.199,0.212,0.219
+LLM + surrogate-guided,0.146,0.209,0.215,0.222

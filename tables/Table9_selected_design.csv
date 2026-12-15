@@ -1,0 +1,8 @@
+Design knob,Selected value
+Substrate,Digital in-memory compute
+Analog MSB bits,4
+Digital precision,8 bits
+Supply voltage,0.9 V
+Buffer entries / policy,16 / rotary
+Threshold shift,–
+"Noise stress, SSCS, gray zone, ADC bits, guard",Inactive for the digital substrate

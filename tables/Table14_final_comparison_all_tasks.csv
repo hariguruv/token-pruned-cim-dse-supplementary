@@ -1,0 +1,7 @@
+Task,System,Score,Pruned (%),Gain (×),Area
+SST-2,Dense floating point,–,0,1.0,–
+SST-2,Dense INT8,–,0,1.0,1.00
+SST-2,"Digital threshold pruning, INT8",–,–,–,–
+SST-2,HyAtt-style analog pruning,–,–,–,–
+SST-2,Selected design,–,92,28.7,1.19
+"MRPC, RTE, CoLA",(same five systems),–,–,–,–

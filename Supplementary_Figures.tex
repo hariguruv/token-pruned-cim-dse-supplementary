@@ -1,0 +1,17 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=2cm]{geometry}\usepackage{graphicx}\usepackage[T1]{fontenc}\usepackage{mathptmx}
+\usepackage{caption}\captionsetup{labelfont=bf}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\title{Supplementary Figures to ``Model-Based Design-Space Exploration of Token-Pruned Transformer Attention Across SRAM, RRAM, and Digital In-Memory Computing''}
+\author{Mohith V and R Sakthivel\\ SENSE, Vellore Institute of Technology, Vellore, Tamil Nadu 632014, India}
+\date{Version 1.0, 2026}
+\begin{document}\maketitle
+\noindent Figures S1--S7 are cited in the paper. Their values are also given in Tables 7, 8, 10 and 12 of the paper and in the CSV files in \texttt{tables/}.
+\begin{figure}[!ht]\centering\includegraphics[width=0.62\textwidth]{figures/supplementary/FigS1_dse_hypervolume.png}\caption{Hypervolume of the evaluated set versus the number of evaluations (one run per strategy). Random search and the two surrogate-guided strategies share the same ten initial designs. NSGA-II rises first and then plateaus at about 0.197, while the other three strategies end between 0.219 and 0.222.}\end{figure}
+\begin{figure}[!ht]\centering\includegraphics[width=0.62\textwidth]{figures/supplementary/FigS2_shap_acc_loss.pdf}\caption{Mean absolute SHAP value of each hardware knob for the predicted score drop. Substrate and threshold shift have the largest influence, followed by the gray-zone width and the noise-stress multiplier.}\end{figure}
+\begin{figure}[!ht]\centering\includegraphics[width=0.62\textwidth]{figures/supplementary/FigS3_shap_energy.pdf}\caption{Mean absolute SHAP value of each hardware knob for the predicted relative energy. The supply voltage dominates, followed by the digital precision and the number of analog bits.}\end{figure}
+\begin{figure}[!ht]\centering\includegraphics[width=0.62\textwidth]{figures/supplementary/FigS4_05_energy_gain_vs_accuracy_drop.pdf}\caption{Modeled energy-efficiency gain versus accuracy drop across SRAM, RRAM and digital in-memory computing substrates.}\end{figure}
+\begin{figure}[!ht]\centering\includegraphics[width=0.62\textwidth]{figures/supplementary/FigS5_06_area_vs_accuracy_drop.pdf}\caption{Modeled relative area versus accuracy drop across SRAM, RRAM and digital in-memory computing substrates.}\end{figure}
+\begin{figure}[!ht]\centering\includegraphics[width=0.62\textwidth]{figures/supplementary/FigS6_08_voltage_scaling_sensitivity.pdf}\caption{Modeled energy-efficiency gain as a function of supply voltage for the selected digital in-memory configuration.}\end{figure}
+\begin{figure}[!ht]\centering\includegraphics[width=0.62\textwidth]{figures/supplementary/FigS7_07_buffer_size_sensitivity.pdf}\caption{Key-value buffer fetch-miss rate by policy and buffer size for the selected design. The usage-aware policies (LFU and reuse-aware) reduce misses at 4, 8 and 16 entries, and all policies converge at 32 entries.}\end{figure}
+\end{document}

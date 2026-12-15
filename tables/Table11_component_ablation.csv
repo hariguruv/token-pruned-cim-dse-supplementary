@@ -1,0 +1,11 @@
+Variant,Gain (×),Score drop (points),Relative area
+Selected design,28.7,0.5,1.19
+Without confidence-gated ADC refinement,28.7,0.5,1.19
+Without SSCS,28.7,0.5,1.19
+Without guard band,28.7,0.5,1.19
+Without reuse-aware buffer policy,28.7,0.5,1.19
+Without voltage scaling (1.0 V),23.3,0.5,1.19
+Without mixed precision (INT8),28.7,0.5,1.19
+SRAM charge-sharing substrate,33.2,3.1,1.17
+RRAM crossbar substrate,25.3,2.9,1.11
+Digital in-memory substrate,28.7,0.5,1.19

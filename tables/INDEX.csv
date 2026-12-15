@@ -1,0 +1,10 @@
+file,paper table,caption,data rows
+Table5_calibration_efficiency_ratios.csv,Table 5,Reproduction of the efficiency ratios reported for HyAtt by the calibrated energy model.,4
+Table7_hypervolume_by_evaluations.csv,Table 7,Hypervolume after selected numbers of evaluations (higher is better; single run). Values were read from Fig. S1 of [80].,4
+Table8_shap_values.csv,Table 8,"Mean absolute SHAP values (×10^-3) of the twelve knobs, read from Figs. S2 and S3 of [80].",12
+Table9_selected_design.csv,Table 9,"Selected design. The values were inferred from Fig. 9 and the area and energy models, and should be replaced by the entries of summary.json.",7
+Table10_substrate_comparison.csv,Table 10,Modeled comparison of the three compute substrates for the evaluated SST-2 configuration.,3
+Table11_component_ablation.csv,Table 11,Component ablation of the selected design (SST-2). Values were read from Fig. 9.,10
+Table12_kv_buffer_fetch_miss.csv,Table 12,Fetch-miss rate by policy and buffer size. Values were read from Fig. S7 of [80].,4
+Table13_robustness_noise_stress.csv,Table 13,Task score on SST-2 versus noise-stress multiplier. ``Aware'' is the network trained with randomized hardware conditions and ``unaware'' the conventionally trained network. Values were read from Fig. 11.,7
+Table14_final_comparison_all_tasks.csv,Table 14,System comparison on all tasks. Gain and area are relative to dense INT8 digital attention. Entries marked ``–'' are to be filled from final\_results.csv.,6
